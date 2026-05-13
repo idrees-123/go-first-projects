@@ -12,7 +12,7 @@ This sends you to:
 
 - `templates/index.html`
 
-That page shows all 10 standalone template designs. Each design is also inside its own folder:
+That page shows all 10 standalone template designs. These are intentionally different design directions, not one repeated layout:
 
 - `templates/01-luxe-electronics/index.html`
 - `templates/02-modest-fashion/index.html`
@@ -26,6 +26,8 @@ That page shows all 10 standalone template designs. Each design is also inside i
 - `templates/10-streetwear-drop/index.html`
 
 These 10 files are fully standalone: CSS and JavaScript are embedded directly inside each `index.html`, so they are easy to open locally in a browser.
+
+The 10 styles include dark neon electronics, editorial fashion, soft beauty, warm home moodboard, bold fitness, playful kids/baby, pop-art snacks, black/gold jewelry, friendly pet care, and brutalist streetwear.
 
 ## Pages
 

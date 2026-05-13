@@ -1,1 +1,1 @@
-Open index.html to preview Noor Jewels template. This is standalone HTML with embedded CSS and JavaScript. Images load from Unsplash, so internet is needed for demo photos.
+Open index.html to preview the distinct 08-jewelry-luxe Shopify HTML design. CSS is embedded in this file. Images load from Unsplash.

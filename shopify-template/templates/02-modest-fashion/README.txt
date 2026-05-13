@@ -1,1 +1,1 @@
-Open index.html to preview Zarina Wear template. This is standalone HTML with embedded CSS and JavaScript. Images load from Unsplash, so internet is needed for demo photos.
+Open index.html to preview the distinct 02-modest-fashion Shopify HTML design. CSS is embedded in this file. Images load from Unsplash.
