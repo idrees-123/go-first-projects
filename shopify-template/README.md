@@ -2,6 +2,31 @@
 
 This directory contains a static, conversion-focused Shopify store design concept for a Pakistan ecommerce launch.
 
+## Open first after download
+
+After downloading and extracting the ZIP, open:
+
+- `OPEN-FIRST.html`
+
+This sends you to:
+
+- `templates/index.html`
+
+That page shows all 10 standalone template designs. Each design is also inside its own folder:
+
+- `templates/01-luxe-electronics/index.html`
+- `templates/02-modest-fashion/index.html`
+- `templates/03-beauty-glow/index.html`
+- `templates/04-home-living/index.html`
+- `templates/05-fitness-active/index.html`
+- `templates/06-kids-baby/index.html`
+- `templates/07-snacks-grocery/index.html`
+- `templates/08-jewelry-luxe/index.html`
+- `templates/09-pet-care/index.html`
+- `templates/10-streetwear-drop/index.html`
+
+These 10 files are fully standalone: CSS and JavaScript are embedded directly inside each `index.html`, so they are easy to open locally in a browser.
+
 ## Pages
 
 - `index.html` - Homepage with hero, trust strip, collections, best sellers, reviews, and email capture.
