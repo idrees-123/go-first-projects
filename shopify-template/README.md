@@ -9,6 +9,17 @@ This directory contains a static, conversion-focused Shopify store design concep
 - `product.html` - Product detail page with gallery, variants, quantity selector, checkout CTAs, trust copy, and sticky mobile CTA.
 - `cart.html` - Cart page with order summary, upsell block, checkout buttons, and payment reassurance.
 
+## Easy local preview
+
+If the CSS looks broken after downloading the ZIP, use the files inside:
+
+- `standalone/index.html`
+- `standalone/collection.html`
+- `standalone/product.html`
+- `standalone/cart.html`
+
+These standalone files have the CSS and JavaScript embedded directly inside each HTML file. Double-click `standalone/index.html` and the design should open correctly in your browser without depending on the `assets` folder path.
+
 ## Assets
 
 - `assets/styles.css` - Shared responsive visual design.
